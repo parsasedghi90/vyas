@@ -10,7 +10,7 @@
 ```
 
 **Developer:** Mr.GB | **Telegram:** @imxnito | **Email:** parsasedghi90@gmail.com
-**Get helped by rami** | 
+**Get helped by rami & v1ksil** | 
 
 > 🔑 Protected by passkey. See `pass.txt` for access info.
 
