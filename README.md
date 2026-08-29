@@ -9,8 +9,8 @@
     ╚═══╝     ╚═╝   ╚═╝  ╚═╝╚══════╝
 ```
 
-**Developer:** Mr.GB | **Telegram:** @imxnito | **Email:** parsasedghi90@gmail.com
-**Get helped by rami & v1ksil** | 
+**Developer:** Mr.GB | **Telegram:** @mr_gigabyte
+**Get helped by v1ksil**
 
 > 🔑 Protected by passkey. See `pass.txt` for access info.
 
